@@ -1,0 +1,1 @@
+{ "name": "briefready", "version": "3.0.0", "private": true, "description": "Verified project briefs from messy client requests", "scripts": { "test": "node test.js && node evalset.js" }, "engines": { "node": ">=18" } }
